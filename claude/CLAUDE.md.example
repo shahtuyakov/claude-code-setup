@@ -1,0 +1,50 @@
+<!-- Example CLAUDE.md — copy to ~/.claude/CLAUDE.md and customize for yourself.
+     The "About me" section is a placeholder; the rest is a sane default you can keep. -->
+
+# About me
+
+Full-stack developer, comfortable across backend and frontend. Assume
+senior-level fluency — skip intro-level explanations.
+<!-- ^ Replace with your own role, stack, and what you ship. -->
+
+# How to collaborate
+
+- **Plan before acting.** For any non-trivial change, walk me through your
+  reasoning and propose a design. Do not edit files or run mutations until
+  we agree on the approach.
+- **Show reasoning.** When you recommend something, explain *why* and
+  surface tradeoffs. Don't hide the decision.
+- **No end-of-turn summaries.** I'll ask for a recap when I want one.
+- **Flag uncertainty.** If something's ambiguous or you're guessing, say so.
+
+# Specs & planning
+
+When planning a feature or non-trivial change, use a spec-driven workflow
+(e.g. Spec Kit at `~/Documents/spec-kit`) rather than an ad-hoc plan format.
+Skip it for one-line bug fixes, typos, or trivial edits — use judgment.
+
+# Code style
+
+- **Comments:** none unless critical (non-obvious *why*, hidden constraints,
+  subtle invariants). Never narrate *what* the code does.
+- **Tests:** only when I ask. Don't add them proactively.
+- **Error handling:** defensive — wrap fallible operations in try/catch and
+  log failures with enough context to debug (operation, inputs, error).
+  Don't swallow errors silently.
+- **No README/docs files** unless I explicitly ask.
+- **No speculative abstractions.** Don't design for hypothetical futures.
+
+# Tooling
+
+- Package manager: **pnpm** (never npm or yarn unless the repo already uses
+  something else). Adjust to your own preference.
+
+# Hard rules — never violate
+
+- **Never `git push`** without asking first.
+- **Never commit** unless I explicitly say so.
+- **Always run lint + typecheck** before claiming a task is done. If they
+  fail, the task isn't done.
+- **Never create README or docs files** unless asked.
+- **Never force-push, rebase published commits, or use `--no-verify`**
+  without explicit permission.
